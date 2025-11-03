@@ -1,0 +1,38 @@
+body {
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: sans-serif;
+}
+
+.memory-game {
+  display: grid;
+  grid-template-columns: repeat(4, 80px);
+  grid-gap: 10px;
+}
+
+.card {
+  width: 80px;
+  height: 80px;
+  background: #ccc;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.card:hover {
+    background: #bbb;
+    transform: scale(1.05);
+}
+.card.Done {
+    background-color: green;
+}
+.card.Done:hover {
+    background-color: rgba(0, 128, 0, 0.764);
+}
